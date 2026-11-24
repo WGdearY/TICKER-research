@@ -4,10 +4,10 @@ Repository,yes,https://github.com/WGdearY/TICKER-research/tree/main/project2,FIN
 Visible executed output,yes,project2/outputs/project2_visible_output.json,Project 2 Visible Executed Output,2026-11-23,N/A,yes,N/A,Regenerate with python3 scripts/project2_summary.py.
 Decision memo Markdown,yes,project2/docs/decision-memo.md,Meridian Foundation Decision Memo,2026-11-23,N/A,yes,N/A,Attach this Markdown file in Brightspace.
 Validation record Markdown,yes,project2/docs/validation-and-ai-use.md,Project 2 Validation and AI Use Record,2026-11-23,N/A,yes,N/A,Attach this Markdown file in Brightspace.
-Video 1,yes,https://www.youtube.com/watch?v=q1eXd1hlFKI,System Evolution and AI-Output Check,2:34,N/A,yes,record after upload,Unlisted; English subtitles published 2026-11-23.
+Video 1,yes,https://www.youtube.com/watch?v=q1eXd1hlFKI,System Evolution and AI-Output Check,2:34,N/A,pending,record after upload,Confirm Unlisted or Public visibility, corrected captions, and logged-out playback.
 Transcript Video 1,yes,project2/docs/transcript-video-1.txt,System Evolution and AI-Output Check Transcript,2:34,N/A,yes,record after video,Transcript supplied from final recording; retain as the actual spoken record.
-Video 2,yes,https://www.youtube.com/watch?v=0hlKxTrzw6M,Codebase Walkthrough,3:48,N/A,yes,record after upload,Unlisted; English subtitles published 2026-11-23.
+Video 2,yes,https://www.youtube.com/watch?v=0hlKxTrzw6M,Codebase Walkthrough,3:48,N/A,pending,record after upload,Confirm Unlisted or Public visibility, corrected captions, and logged-out playback.
 Transcript Video 2,yes,project2/docs/transcript-video-2.txt,Codebase Walkthrough Transcript,3:48,N/A,yes,record after video,Transcript supplied from final recording; retain as the actual spoken record.
-Video 3,yes,https://www.youtube.com/watch?v=wxciwWw5MwU,Investment Committee Presentation,3:38,N/A,yes,record after upload,Unlisted; English subtitles published 2026-11-23.
+Video 3,yes,https://www.youtube.com/watch?v=wxciwWw5MwU,Investment Committee Presentation,3:38,N/A,pending,record after upload,Confirm Unlisted or Public visibility, corrected captions, and logged-out playback.
 Transcript Video 3,yes,project2/docs/transcript-video-3.txt,Investment Committee Presentation Transcript,3:38,N/A,yes,record after video,Transcript supplied from final recording; retain as the actual spoken record.
 Deployed output,no,N/A,Optional live deployment,N/A,N/A,N/A,N/A,A local runnable app plus visible executed output is required; a public deployment is optional.
