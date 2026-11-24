@@ -1,0 +1,13 @@
+item,required,location_or_url,title,duration_or_as_of,timestamp_index,access_checked,frozen_or_commit_id,notes
+Research evolution / editions,no,N/A,Project 2 has no Edition A or Edition B,N/A,N/A,N/A,N/A,Project 2 Video 1 instead covers system/thinking change and one checked AI output.
+Repository,yes,https://github.com/WGdearY/TICKER-research/tree/main/project2,FIN 439 Project 2 Investment Management Application,2026-11-23,N/A,pending,record after commit,Must be accessible to the instructional team; include code data README tests and docs.
+Visible executed output,yes,project2/outputs/project2_visible_output.json,Project 2 Visible Executed Output,2026-11-23,N/A,yes,N/A,Regenerate with python3 scripts/project2_summary.py.
+Decision memo Markdown,yes,project2/docs/decision-memo.md,Meridian Foundation Decision Memo,2026-11-23,N/A,yes,N/A,Attach this Markdown file in Brightspace.
+Validation record Markdown,yes,project2/docs/validation-and-ai-use.md,Project 2 Validation and AI Use Record,2026-11-23,N/A,yes,N/A,Attach this Markdown file in Brightspace.
+Video 1,yes,https://www.youtube.com/watch?v=q1eXd1hlFKI,System Evolution and AI-Output Check,2:34,N/A,yes,record after upload,Unlisted; English subtitles published 2026-11-23.
+Transcript Video 1,yes,project2/docs/transcript-video-1.txt,System Evolution and AI-Output Check Transcript,2:34,N/A,yes,record after video,Transcript supplied from final recording; retain as the actual spoken record.
+Video 2,yes,https://www.youtube.com/watch?v=0hlKxTrzw6M,Codebase Walkthrough,3:48,N/A,yes,record after upload,Unlisted; English subtitles published 2026-11-23.
+Transcript Video 2,yes,project2/docs/transcript-video-2.txt,Codebase Walkthrough Transcript,3:48,N/A,yes,record after video,Transcript supplied from final recording; retain as the actual spoken record.
+Video 3,yes,https://www.youtube.com/watch?v=wxciwWw5MwU,Investment Committee Presentation,3:38,N/A,yes,record after upload,Unlisted; English subtitles published 2026-11-23.
+Transcript Video 3,yes,project2/docs/transcript-video-3.txt,Investment Committee Presentation Transcript,3:38,N/A,yes,record after video,Transcript supplied from final recording; retain as the actual spoken record.
+Deployed output,no,N/A,Optional live deployment,N/A,N/A,N/A,N/A,A local runnable app plus visible executed output is required; a public deployment is optional.

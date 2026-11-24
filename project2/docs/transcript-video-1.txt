@@ -1,0 +1,11 @@
+Hi, this is Will, and this is my Project 2 app for FIN 439, built for a foundation called Meridian. My final decision has two parts.
+
+First, I reject the timing signal. It uses the high-yield bond spread to decide when to hold stocks and when to hold T-bills. We tested it on twelve months of data the rule had never seen. The signal lost 1.86 percent. Buying and holding made 8.21 percent. Then we ran the signal in reverse, as a placebo test, and the reverse made 11.59 percent. So the signal has no edge, and I reject it.
+
+Second, I do not adopt the portfolio yet. It is a simple mix: 40 percent bonds, 60 percent stocks. The weights come from inverse volatility — less weight for assets that move more. But this is only a test model, not an adopted portfolio. And the committee has not decided what matters most: paying out money, tracking the benchmark, or beating inflation by 4 percent. I will not invent that goal for them.
+
+And here is the code. This file is my validation record. The project has two editions. Edition A is what you saw: a tool for decisions, built on course data, testing the frozen rule. Edition B is for real investing. It needs real holdings, cash flows, liquidity data, live prices, and a recorded committee decision. I do not have those, so Edition B stays off.
+
+Last, I tested my riskiest claim before trusting it. If U.S. and international stocks move together more — correlation from 0.75 to 0.90 — volatility should rise from 11.12 to 11.55 percent. I wrote that prediction down first. Then I ran the test, and the result matched.
+
+The signal failed its holdout test and its placebo test. So I rejected it — I did not tune it until it looked good. So this is my Video 1, and thank you.

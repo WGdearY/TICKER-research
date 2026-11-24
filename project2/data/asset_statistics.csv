@@ -1,0 +1,5 @@
+asset,expected_return,volatility
+GovBond,4.0,6.0
+CorpBond,5.5,9.0
+USEquity,8.5,18.0
+IntlEquity,7.5,20.0

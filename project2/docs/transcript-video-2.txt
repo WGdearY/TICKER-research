@@ -1,0 +1,11 @@
+Hi, this is Will, and I'm going to show you the codebase walkthrough for Project 2. This folder holds a complete investment management app for the Meridian Foundation Reserve. Anyone can run it and check my work. The README explains how to set it up, where the data comes from, and the final decision that I made: defer the portfolio and reject the signal.
+
+So first, the README here — everything should be included in here. And then we go to the terminal. Anyone can repeat my checks with just one command. I already did it here — the tests passed. And the project needs only one software package, Streamlit. It uses no passwords, no API keys, and no live data. The tests check two covariance values against hand-computed answers. They confirm the test portfolio is fully invested — 40 percent bonds and 60 percent stocks. And they reproduce the failed holdout result.
+
+So here's our test engine here. This file is the test file. It makes every calculation claim easy to inspect. It checks the covariance formula directly, and it verifies the holdout numbers before the app shows any decision.
+
+And we go into the engine file here. This file is the engine. It does all the math. It loads the asset data and the signal data. It builds the covariance matrix. It creates the equal-weight and inverse-volatility portfolios, and it checks the mandate rules. It also runs the backtest: a one-month lag, a cost for every switch, the buy-and-hold benchmark, and the placebo — all on the same data.
+
+So let's go to the website here. Now the app itself. This page compares three portfolios: equal weight, inverse volatility, and the 60/40 mechanics probe. It also shows stress tests for returns and correlation. Some mandate rules cannot be tested here — for example, issuer limits and liquidity. Those need real holdings data. The app says this honestly. It does not claim compliance without evidence.
+
+And let's go to the backtest here. The last page shows the backtest. The design is frozen: a one-month lag, a cost of 0.10 percent per switch, a T-bill return of 0.30 percent per month, and a twelve-month holdout. The rule failed the holdout, and the placebo beat it. So the app rejects the signal. And this is the Video 2 for Project 2.

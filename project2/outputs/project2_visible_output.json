@@ -1,0 +1,584 @@
+{
+  "project": "FIN 439 Project 2 \u2014 Investment Management Application",
+  "as_of": "2026-10 course teaching inputs; signal panel through 2026-09",
+  "intended_user": "Meridian Foundation investment committee",
+  "decision": {
+    "portfolio": "DEFER adoption pending a committee-selected optimization objective and loss-limit response.",
+    "signal": "REJECT the OAS timing overlay after failed holdout and placebo comparison."
+  },
+  "portfolio_comparison": [
+    {
+      "label": "Equal Weight",
+      "weights_pct": {
+        "GovBond": 25.0,
+        "CorpBond": 25.0,
+        "USEquity": 25.0,
+        "IntlEquity": 25.0
+      },
+      "expected_return_pct": 6.38,
+      "volatility_pct": 9.8
+    },
+    {
+      "label": "Inverse Volatility",
+      "weights_pct": {
+        "GovBond": 43.48,
+        "CorpBond": 28.99,
+        "USEquity": 14.49,
+        "IntlEquity": 13.04
+      },
+      "expected_return_pct": 5.54,
+      "volatility_pct": 6.8
+    },
+    {
+      "label": "60/40 Mechanics Probe",
+      "weights_pct": {
+        "GovBond": 24.0,
+        "CorpBond": 16.0,
+        "USEquity": 31.58,
+        "IntlEquity": 28.42
+      },
+      "expected_return_pct": 6.66,
+      "volatility_pct": 11.12
+    }
+  ],
+  "frozen_backtest": {
+    "lag_months": 1,
+    "switch_cost_pct": 0.1,
+    "bills_return_pct_per_month": 0.3,
+    "development": {
+      "start": "2024-10",
+      "end": "2025-09",
+      "rule": {
+        "gross_pct": 3.4363772198048315,
+        "net_pct": 2.3072792443729506,
+        "bh_pct": 10.363295507173586,
+        "switches": 11,
+        "final_position": "equity",
+        "detail": [
+          {
+            "month": "2024-10",
+            "signal_month": "2024-09",
+            "signal": -0.15,
+            "position": "bills",
+            "equity_ret": 1.8,
+            "gross_ret": 0.3,
+            "cost": 0.0,
+            "net_ret": 0.3
+          },
+          {
+            "month": "2024-11",
+            "signal_month": "2024-10",
+            "signal": 0.22,
+            "position": "equity",
+            "equity_ret": 3.2,
+            "gross_ret": 3.2,
+            "cost": 0.1,
+            "net_ret": 3.1
+          },
+          {
+            "month": "2024-12",
+            "signal_month": "2024-11",
+            "signal": -0.34,
+            "position": "bills",
+            "equity_ret": 0.5,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2025-01",
+            "signal_month": "2024-12",
+            "signal": 0.18,
+            "position": "equity",
+            "equity_ret": -1.2,
+            "gross_ret": -1.2,
+            "cost": 0.1,
+            "net_ret": -1.3
+          },
+          {
+            "month": "2025-02",
+            "signal_month": "2025-01",
+            "signal": -0.41,
+            "position": "bills",
+            "equity_ret": 2.8,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2025-03",
+            "signal_month": "2025-02",
+            "signal": 0.29,
+            "position": "equity",
+            "equity_ret": 1.4,
+            "gross_ret": 1.4,
+            "cost": 0.1,
+            "net_ret": 1.2999999999999998
+          },
+          {
+            "month": "2025-04",
+            "signal_month": "2025-03",
+            "signal": -0.12,
+            "position": "bills",
+            "equity_ret": -0.8,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2025-05",
+            "signal_month": "2025-04",
+            "signal": 0.45,
+            "position": "equity",
+            "equity_ret": -2.1,
+            "gross_ret": -2.1,
+            "cost": 0.1,
+            "net_ret": -2.2
+          },
+          {
+            "month": "2025-06",
+            "signal_month": "2025-05",
+            "signal": -0.58,
+            "position": "bills",
+            "equity_ret": 3.5,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2025-07",
+            "signal_month": "2025-06",
+            "signal": 0.33,
+            "position": "equity",
+            "equity_ret": 1.9,
+            "gross_ret": 1.9,
+            "cost": 0.1,
+            "net_ret": 1.7999999999999998
+          },
+          {
+            "month": "2025-08",
+            "signal_month": "2025-07",
+            "signal": -0.27,
+            "position": "bills",
+            "equity_ret": 0.6,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2025-09",
+            "signal_month": "2025-08",
+            "signal": 0.14,
+            "position": "equity",
+            "equity_ret": -1.5,
+            "gross_ret": -1.5,
+            "cost": 0.1,
+            "net_ret": -1.6
+          }
+        ]
+      },
+      "placebo": {
+        "gross_pct": 10.601891735014002,
+        "net_pct": 9.292835511521847,
+        "bh_pct": 10.363295507173586,
+        "switches": 12,
+        "final_position": "bills",
+        "detail": [
+          {
+            "month": "2024-10",
+            "signal_month": "2024-09",
+            "signal": -0.15,
+            "position": "equity",
+            "equity_ret": 1.8,
+            "gross_ret": 1.8,
+            "cost": 0.1,
+            "net_ret": 1.7
+          },
+          {
+            "month": "2024-11",
+            "signal_month": "2024-10",
+            "signal": 0.22,
+            "position": "bills",
+            "equity_ret": 3.2,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2024-12",
+            "signal_month": "2024-11",
+            "signal": -0.34,
+            "position": "equity",
+            "equity_ret": 0.5,
+            "gross_ret": 0.5,
+            "cost": 0.1,
+            "net_ret": 0.4
+          },
+          {
+            "month": "2025-01",
+            "signal_month": "2024-12",
+            "signal": 0.18,
+            "position": "bills",
+            "equity_ret": -1.2,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2025-02",
+            "signal_month": "2025-01",
+            "signal": -0.41,
+            "position": "equity",
+            "equity_ret": 2.8,
+            "gross_ret": 2.8,
+            "cost": 0.1,
+            "net_ret": 2.6999999999999997
+          },
+          {
+            "month": "2025-03",
+            "signal_month": "2025-02",
+            "signal": 0.29,
+            "position": "bills",
+            "equity_ret": 1.4,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2025-04",
+            "signal_month": "2025-03",
+            "signal": -0.12,
+            "position": "equity",
+            "equity_ret": -0.8,
+            "gross_ret": -0.8,
+            "cost": 0.1,
+            "net_ret": -0.9
+          },
+          {
+            "month": "2025-05",
+            "signal_month": "2025-04",
+            "signal": 0.45,
+            "position": "bills",
+            "equity_ret": -2.1,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2025-06",
+            "signal_month": "2025-05",
+            "signal": -0.58,
+            "position": "equity",
+            "equity_ret": 3.5,
+            "gross_ret": 3.5,
+            "cost": 0.1,
+            "net_ret": 3.4
+          },
+          {
+            "month": "2025-07",
+            "signal_month": "2025-06",
+            "signal": 0.33,
+            "position": "bills",
+            "equity_ret": 1.9,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2025-08",
+            "signal_month": "2025-07",
+            "signal": -0.27,
+            "position": "equity",
+            "equity_ret": 0.6,
+            "gross_ret": 0.6,
+            "cost": 0.1,
+            "net_ret": 0.5
+          },
+          {
+            "month": "2025-09",
+            "signal_month": "2025-08",
+            "signal": 0.14,
+            "position": "bills",
+            "equity_ret": -1.5,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          }
+        ]
+      }
+    },
+    "holdout": {
+      "start": "2025-10",
+      "end": "2026-09",
+      "rule": {
+        "gross_pct": -0.6740717156336173,
+        "net_pct": -1.8601892286034483,
+        "bh_pct": 8.206434678836017,
+        "switches": 12,
+        "final_position": "equity",
+        "detail": [
+          {
+            "month": "2025-10",
+            "signal_month": "2025-09",
+            "signal": -0.39,
+            "position": "bills",
+            "equity_ret": 2.3,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2025-11",
+            "signal_month": "2025-10",
+            "signal": 0.51,
+            "position": "equity",
+            "equity_ret": 1.1,
+            "gross_ret": 1.1,
+            "cost": 0.1,
+            "net_ret": 1.0
+          },
+          {
+            "month": "2025-12",
+            "signal_month": "2025-11",
+            "signal": -0.22,
+            "position": "bills",
+            "equity_ret": 2.7,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2026-01",
+            "signal_month": "2025-12",
+            "signal": 0.37,
+            "position": "equity",
+            "equity_ret": -1.8,
+            "gross_ret": -1.8,
+            "cost": 0.1,
+            "net_ret": -1.9000000000000001
+          },
+          {
+            "month": "2026-02",
+            "signal_month": "2026-01",
+            "signal": -0.48,
+            "position": "bills",
+            "equity_ret": 0.9,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2026-03",
+            "signal_month": "2026-02",
+            "signal": 0.25,
+            "position": "equity",
+            "equity_ret": -2.4,
+            "gross_ret": -2.4,
+            "cost": 0.1,
+            "net_ret": -2.5
+          },
+          {
+            "month": "2026-04",
+            "signal_month": "2026-03",
+            "signal": -0.63,
+            "position": "bills",
+            "equity_ret": 3.1,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2026-05",
+            "signal_month": "2026-04",
+            "signal": 0.42,
+            "position": "equity",
+            "equity_ret": 0.4,
+            "gross_ret": 0.4,
+            "cost": 0.1,
+            "net_ret": 0.30000000000000004
+          },
+          {
+            "month": "2026-06",
+            "signal_month": "2026-05",
+            "signal": -0.31,
+            "position": "bills",
+            "equity_ret": -0.7,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2026-07",
+            "signal_month": "2026-06",
+            "signal": 0.19,
+            "position": "equity",
+            "equity_ret": -1.3,
+            "gross_ret": -1.3,
+            "cost": 0.1,
+            "net_ret": -1.4000000000000001
+          },
+          {
+            "month": "2026-08",
+            "signal_month": "2026-07",
+            "signal": -0.55,
+            "position": "bills",
+            "equity_ret": 2.2,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2026-09",
+            "signal_month": "2026-08",
+            "signal": 0.38,
+            "position": "equity",
+            "equity_ret": 1.6,
+            "gross_ret": 1.6,
+            "cost": 0.1,
+            "net_ret": 1.5
+          }
+        ]
+      },
+      "placebo": {
+        "gross_pct": 12.928003787692743,
+        "net_pct": 11.593720436083665,
+        "bh_pct": 8.206434678836017,
+        "switches": 12,
+        "final_position": "bills",
+        "detail": [
+          {
+            "month": "2025-10",
+            "signal_month": "2025-09",
+            "signal": -0.39,
+            "position": "equity",
+            "equity_ret": 2.3,
+            "gross_ret": 2.3,
+            "cost": 0.1,
+            "net_ret": 2.1999999999999997
+          },
+          {
+            "month": "2025-11",
+            "signal_month": "2025-10",
+            "signal": 0.51,
+            "position": "bills",
+            "equity_ret": 1.1,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2025-12",
+            "signal_month": "2025-11",
+            "signal": -0.22,
+            "position": "equity",
+            "equity_ret": 2.7,
+            "gross_ret": 2.7,
+            "cost": 0.1,
+            "net_ret": 2.6
+          },
+          {
+            "month": "2026-01",
+            "signal_month": "2025-12",
+            "signal": 0.37,
+            "position": "bills",
+            "equity_ret": -1.8,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2026-02",
+            "signal_month": "2026-01",
+            "signal": -0.48,
+            "position": "equity",
+            "equity_ret": 0.9,
+            "gross_ret": 0.9,
+            "cost": 0.1,
+            "net_ret": 0.8
+          },
+          {
+            "month": "2026-03",
+            "signal_month": "2026-02",
+            "signal": 0.25,
+            "position": "bills",
+            "equity_ret": -2.4,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2026-04",
+            "signal_month": "2026-03",
+            "signal": -0.63,
+            "position": "equity",
+            "equity_ret": 3.1,
+            "gross_ret": 3.1,
+            "cost": 0.1,
+            "net_ret": 3.0
+          },
+          {
+            "month": "2026-05",
+            "signal_month": "2026-04",
+            "signal": 0.42,
+            "position": "bills",
+            "equity_ret": 0.4,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2026-06",
+            "signal_month": "2026-05",
+            "signal": -0.31,
+            "position": "equity",
+            "equity_ret": -0.7,
+            "gross_ret": -0.7,
+            "cost": 0.1,
+            "net_ret": -0.7999999999999999
+          },
+          {
+            "month": "2026-07",
+            "signal_month": "2026-06",
+            "signal": 0.19,
+            "position": "bills",
+            "equity_ret": -1.3,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          },
+          {
+            "month": "2026-08",
+            "signal_month": "2026-07",
+            "signal": -0.55,
+            "position": "equity",
+            "equity_ret": 2.2,
+            "gross_ret": 2.2,
+            "cost": 0.1,
+            "net_ret": 2.1
+          },
+          {
+            "month": "2026-09",
+            "signal_month": "2026-08",
+            "signal": 0.38,
+            "position": "bills",
+            "equity_ret": 1.6,
+            "gross_ret": 0.3,
+            "cost": 0.1,
+            "net_ret": 0.19999999999999998
+          }
+        ]
+      }
+    }
+  },
+  "validation": {
+    "covariance_govbond_govbond": 0.0036,
+    "covariance_usequity_intlequity": 0.027000000000000003,
+    "holdout_failure_rule_triggered": true,
+    "placebo_beats_rule": true
+  },
+  "limitations": [
+    "Course-authored teaching inputs are not live investment forecasts.",
+    "Four asset-class inputs cannot test issuer concentration, cash reserve, five-day liquidity, turnover, or loss-limit response.",
+    "The 24-month signal sample is too short for statistical significance."
+  ]
+}
