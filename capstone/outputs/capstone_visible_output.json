@@ -1,0 +1,70 @@
+{
+  "system": "Capstone — Integrated Financial Analysis System",
+  "author": "Will Gao (gao713@purdue.edu)",
+  "as_of": "2026-12-06",
+  "market_price_date": "2026-09-02",
+  "signal_data_as_of": "2026-09-30",
+  "decision": {
+    "portfolio_action": "DEFER adoption",
+    "signal_action": "REJECT OAS timing signal",
+    "system_action": "DEFER the system for decision use"
+  },
+  "dcf_nke": {
+    "engine_value_per_share_usd": 30.19,
+    "memo_value_per_share_usd": 48.53,
+    "market_price_usd": 38.24,
+    "implied_annual_return_pct": -4.62,
+    "horizon_years": 5
+  },
+  "candidate_60_40_constrained_iv": {
+    "weights_pct": {
+      "GovBond": 24.00,
+      "CorpBond": 16.00,
+      "USEquity": 31.58,
+      "IntlEquity": 28.42
+    },
+    "dcf_off": {
+      "expected_return_pct": 6.66,
+      "volatility_pct": 11.12,
+      "net_of_cost_25bps_pct": 6.41
+    },
+    "dcf_on": {
+      "expected_return_pct": 2.51,
+      "volatility_pct": 11.12,
+      "net_of_cost_25bps_pct": 2.26
+    }
+  },
+  "signal_oas": {
+    "development_oct2024_sep2025": {
+      "rule_net_pct": 2.31,
+      "placebo_net_pct": 9.29,
+      "buy_and_hold_pct": 10.36,
+      "switches": 11
+    },
+    "holdout_oct2025_sep2026": {
+      "rule_net_pct": -1.86,
+      "placebo_net_pct": 11.59,
+      "buy_and_hold_pct": 8.21,
+      "switches": 12,
+      "failure_rule_triggered": true
+    }
+  },
+  "mandate_arithmetic": {
+    "objective": "CPI + 4% net of costs",
+    "dcf_on_net_pct": 2.26,
+    "cpi_break_even_dcf_on_pct": -1.74,
+    "dcf_off_net_pct": 6.41,
+    "cpi_break_even_dcf_off_pct": 2.41,
+    "cpi_plus_4_status": "NOT TESTABLE — E[r] is a teaching input, not a 5-year real-return forecast"
+  },
+  "stress_tests": {
+    "usequity_plus_1pp_expected_return_pct": 6.97,
+    "correlation_0.90_volatility_pct": 11.55,
+    "max_weight_pct": 31.58
+  },
+  "notes": [
+    "All figures recomputed from engine.py on 2026-12-06 and matched against the Dec 4, 2026 live-app run.",
+    "This file shows material inputs, as-of date, and the decision without running code.",
+    "Education, not investment advice."
+  ]
+}
