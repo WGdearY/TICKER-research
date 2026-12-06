@@ -6,7 +6,7 @@ Decision memo Markdown,yes,capstone/docs/decision-memo.md,Capstone Decision Memo
 Validation record Markdown,yes,capstone/docs/validation-and-ai-use.md,Capstone Validation and AI Use Record,2026-12-06,N/A,yes,record after commit,Includes the Locked Changed-Input Record; attach this Markdown file in Brightspace.
 Cross-component test,yes,capstone/docs/cross-component-test.md,Cross-Component Test — DCF vs Signal vs Mandate,2026-12-06,N/A,yes,record after commit,Base requirement 5: DCF toggle moves expected return only; signal verdict independent of the toggle.
 Integration record,yes,capstone/INTEGRATION.md,Integration — Project 1 DCF and Project 2 Allocation,2026-12-06,N/A,yes,record after commit,One shared input (USEquity expected return) and the $48.53 vs $30.19 reconciliation.
-Launch post draft,yes,capstone/docs/launch-post.md,Capstone Launch Post (~800 words),to be written Dec 7,N/A,pending,record after commit,Publishing optional encouraged never graded.
+Launch post draft,yes,capstone/docs/launch-post.md,Capstone Launch Post (~800 words),2026-12-06,N/A,yes,record after commit,772 words; publishing optional encouraged never graded.
 Video 1,yes,to be recorded Dec 9 2026,How I Built It with AI,6:00 at most,N/A,pending,record after upload,Confirm Unlisted or Public visibility corrected captions and logged-out playback.
 Transcript Video 1,yes,capstone/docs/transcript-video-1.txt,How I Built It with AI Transcript,6:00 at most,N/A,pending,record after video,Transcript supplied from final recording; retain as the actual spoken record.
 Video 2,yes,to be recorded Dec 9 2026,Technical Overview,10:00 at most,N/A,pending,record after upload,Confirm Unlisted or Public visibility corrected captions and logged-out playback.
