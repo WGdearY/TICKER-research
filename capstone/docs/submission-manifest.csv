@@ -7,10 +7,10 @@ Validation record Markdown,yes,capstone/docs/validation-and-ai-use.md,Capstone V
 Cross-component test,yes,capstone/docs/cross-component-test.md,Cross-Component Test — DCF vs Signal vs Mandate,2026-12-06,N/A,yes,record after commit,Base requirement 5: DCF toggle moves expected return only; signal verdict independent of the toggle.
 Integration record,yes,capstone/INTEGRATION.md,Integration — Project 1 DCF and Project 2 Allocation,2026-12-06,N/A,yes,record after commit,One shared input (USEquity expected return) and the $48.53 vs $30.19 reconciliation.
 Launch post draft,yes,capstone/docs/launch-post.md,Capstone Launch Post (~800 words),2026-12-06,N/A,yes,record after commit,772 words; publishing optional encouraged never graded.
-Video 1,yes,to be recorded Dec 9 2026,How I Built It with AI,6:00 at most,N/A,pending,record after upload,Confirm Unlisted or Public visibility corrected captions and logged-out playback.
-Transcript Video 1,yes,capstone/docs/transcript-video-1.txt,How I Built It with AI Transcript,6:00 at most,N/A,pending,record after video,Transcript supplied from final recording; retain as the actual spoken record.
-Video 2,yes,to be recorded Dec 9 2026,Technical Overview,10:00 at most,N/A,pending,record after upload,Confirm Unlisted or Public visibility corrected captions and logged-out playback.
-Transcript Video 2,yes,capstone/docs/transcript-video-2.txt,Technical Overview Transcript,10:00 at most,N/A,pending,record after video,Transcript supplied from final recording; retain as the actual spoken record.
-Video 3,yes,to be recorded Dec 9 2026,Committee Presentation (opens with system running live),8:00 at most,N/A,pending,record after upload,Confirm Unlisted or Public visibility corrected captions and logged-out playback.
-Transcript Video 3,yes,capstone/docs/transcript-video-3.txt,Committee Presentation Transcript,8:00 at most,N/A,pending,record after video,Transcript supplied from final recording; retain as the actual spoken record.
+Video 1,yes,https://youtu.be/iNt1Cn7jL5o,How I Built It with AI,3:58,2026-12-10,yes,record after upload,Unlisted; logged-out playback verified Dec 10.
+Transcript Video 1,yes,capstone/docs/transcript-video-1.txt,How I Built It with AI Transcript,3:58,2026-12-10,yes,record after video,Transcript supplied from final recording; retain as the actual spoken record.
+Video 2,yes,https://youtu.be/dOr7UOJNBK0,Technical Overview,6:44,2026-12-10,yes,record after upload,Unlisted; logged-out playback verified Dec 10.
+Transcript Video 2,yes,capstone/docs/transcript-video-2.txt,Technical Overview Transcript,6:44,2026-12-10,yes,record after video,Transcript supplied from final recording; retain as the actual spoken record.
+Video 3,yes,https://youtu.be/0gof2g1uZmg,Committee Presentation (opens with system running live),5:01,2026-12-10,yes,record after upload,Unlisted; logged-out playback verified Dec 10.
+Transcript Video 3,yes,capstone/docs/transcript-video-3.txt,Committee Presentation Transcript,5:01,2026-12-10,yes,record after video,Transcript supplied from final recording; retain as the actual spoken record.
 Deployed output,no,N/A,Optional live deployment,N/A,N/A,N/A,N/A,A local runnable app plus visible executed output is required; a public deployment is optional.
