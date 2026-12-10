@@ -42,6 +42,10 @@ Weights are unchanged by the toggle (GovBond 24.00%, CorpBond 16.00%, USEquity 3
 
 **Required committee decision:** choose whether the pilot primarily optimizes distribution funding, benchmark tracking, or the CPI + 4% objective; define what happens after a calendar-year loss-limit breach. Lab 13 identifies this as the decision that must precede portfolio adoption. It — not the DCF number — is the binding reason for DEFER.
 
+## Edition A — the pre-model view
+
+Before any model, my Edition A view (October 27, 2026) was Watch/Defer: at around $38, I would not initiate. If the turnaround works and gross margins recover toward 44%, fair value is $45–50; if China stays weak and Nike Direct keeps shrinking, fair value is $28–32. The boundary is this: Edition A is judgment before any model; Edition B is what the models say. The engine DCF value of $30.19 sits inside Edition A's downside range, and the memo DCF value of $48.53 sits inside the upside range — the two models bracket the pre-model range rather than contradicting it. The DEFER recommendation is consistent with Edition A's preliminary Watch/Defer.
+
 ## The Signal — Rejected
 
 The ICE BofA US High Yield OAS (BAMLH0A0HYM2) was tested as a timing signal (spread tightening → hold equity; widening → hold T-bills) with a 1-month lag, 0.10% switching cost, and a true holdout.
