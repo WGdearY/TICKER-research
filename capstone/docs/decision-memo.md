@@ -48,7 +48,7 @@ Before any model, my Edition A view (October 27, 2026) was Watch/Defer: at aroun
 
 ## The Signal — Rejected
 
-The ICE BofA US High Yield OAS (BAMLH0A0HYM2) was tested as a timing signal (spread tightening → hold equity; widening → hold T-bills) with a 1-month lag, 0.10% switching cost, and a true holdout.
+The ICE BofA US High Yield OAS (BAMLH0A0HYM2) was tested as a timing signal (spread tightening → hold equity; widening → hold T-bills) with a 1-month lag, 0.10% switching cost, and a true holdout. Data: ICE BofA US High Yield Index Option-Adjusted Spread (BAMLH0A0HYM2) via FRED (Federal Reserve Bank of St. Louis), public data; signal data as of September 30, 2026.
 
 | Period | Rule Net | Placebo Net | Buy & Hold |
 |---|---:|---:|---:|
